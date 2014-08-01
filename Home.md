@@ -6,8 +6,8 @@ Cobar是提供关系型数据库（MySQL）分布式服务的中间件，它可�
 * 集群日处理在线数据流量TB级别以上。
 
 # 文档
-* 快速上手
-* 用户手册
+* [快速上手](https://github.com/alibaba/cobar/wiki/%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B)
+* [用户手册](https://github.com/alibaba/cobar/wiki/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C)
 
 # 下载
 * [1.2.7](https://github.com/alibaba/cobar/wiki/%E4%B8%8B%E8%BD%BD)
