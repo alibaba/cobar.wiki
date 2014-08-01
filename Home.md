@@ -13,6 +13,10 @@ Cobar是提供关系型数据库（MySQL）分布式服务的中间件，它可�
 * [1.2.7](https://github.com/alibaba/cobar/wiki/%E4%B8%8B%E8%BD%BD)
 
 # 交流
+* 旺旺群：1362117836
+* 邮箱组：ali-cobar@list.alibaba-inc.com
+* 个人邮箱：xianmao.hexm@alibaba-inc.com
+
 
 # 其他
 * [原wiki用户使用手册 下载](https://github.com/alibaba/cobar/blob/master/doc/Cobar%20-%20Alibaba%20Open%20Sesame.pdf?raw=true)
