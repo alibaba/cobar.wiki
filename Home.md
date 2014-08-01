@@ -10,7 +10,9 @@ Cobar是提供关系型数据库（MySQL）分布式服务的中间件，它可�
 * [用户手册](https://github.com/alibaba/cobar/wiki/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C)
 
 # 下载
-* [1.2.7](https://github.com/alibaba/cobar/wiki/%E4%B8%8B%E8%BD%BD)
+* [cobar-server](https://github.com/alibaba/cobar/wiki/%E4%B8%8B%E8%BD%BD)
+* [cobar-driver](https://github.com/alibaba/cobar/wiki/%E4%B8%8B%E8%BD%BD)
+* [cobar-manager](https://github.com/alibaba/cobar/wiki/%E4%B8%8B%E8%BD%BD)
 
 # 交流
 * 旺旺群：1362117836
