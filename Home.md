@@ -25,4 +25,4 @@ Cobar是提供关系型数据库（MySQL）分布式服务的中间件，它可�
 * [(原wiki)快速上手](https://github.com/alibaba/cobar/blob/master/doc/Cobar_startup%20-%20Alibaba%20Open%20Sesame.pdf?raw=true)
 * [(原wiki)用户手册](https://github.com/alibaba/cobar/blob/master/doc/Cobar%20-%20Alibaba%20Open%20Sesame.pdf?raw=true)
 * [Cobar实现原理分享PPT](https://github.com/alibaba/cobar/blob/master/doc/cobarSolution.ppt?raw=true)
-* [2012年9月程序员杂志Cobar专访资料](https://github.com/alibaba/cobar/blob/master/doc/programmer201209.pdf?raw=true)
+* [2012年9月程序员杂志Cobar专访PDF](https://github.com/alibaba/cobar/blob/master/doc/programmer201209.pdf?raw=true)
