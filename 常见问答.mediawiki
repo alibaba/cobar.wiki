@@ -34,9 +34,9 @@
   在8066端口使用Cobar提供的explain语句，explain加上你所要执行的SQL，Cobar将会返回改SQL将被路由到哪些库执行而并不真正执行SQL。
 
 7.cobar-manager如何部署？
-  1.修改WEB-INF/ 或者 源码 src/main/resource/ 中log4j日志输出路径,日志级别调整为INFO及以上
-  2.将WEB-INF/ 或者 源码 src/main/resource/ 中的cluster.xml, cobar.xml, user.xml,property.xml 拷贝到某个固定目录，比如/home/admin/xml/
-  3.修改WEB-INF/xmlpath.properties 中文件内容为 xmlpath=/home/admin/xml/
+  1.修改WEB-INF/或者源码src/main/resource/中log4j日志输出路径,日志级别调整为INFO及以上
+  2.将WEB-INF/或者源码src/main/resource/中的cluster.xml, cobar.xml, user.xml,property.xml拷贝到某个固定目录，比如/home/admin/xml/
+  3.修改WEB-INF/xmlpath.properties中文件内容为xmlpath=/home/admin/xml/
   4.源码打包，将war包放入web容器执行
   5.user.xml记录的初始用户名和密码为root/123456
 
