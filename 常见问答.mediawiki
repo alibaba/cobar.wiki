@@ -44,9 +44,9 @@
   4.源码打包，将war包放入web容器执行
   5.user.xml记录的初始用户名和密码为root/123456
 
-8.Invaild Datasource:0
-  执行sql时如果遇到此错误，则是数据源datasource配置有误（如：ip，port，user，
-  password错误），请配合启动错误日志检查相关配置。
+8. 日志出现Invaild Datasource?
+  执行sql时如果遇到此错误，则是数据源datasource配置有误（如ip，port，user，password错误），
+  请配合启动错误日志检查相关配置。
   
 9.为什么经常抛出异常“connection reset”  "connection link failure"  "broken pipe"？
   一般来说以上问题都是由于连接池配置不对引起的。可能是应用连接池配置了但是没有生效，
