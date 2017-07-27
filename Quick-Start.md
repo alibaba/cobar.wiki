@@ -9,7 +9,7 @@
     - 操作系统: Linux或者Windows (推荐在Linux环境下运行Cobar)
     - MySQL: http://www.mysql.com/downloads/ (推荐使用5.1以上版本)
     - JDK: http://www.oracle.com/technetwork/java/javase/downloads/ (推荐使用1.6以上版本)
-    - Cobar: http://code.alibabatech.com/wiki/display/cobar/release/ (下载tar.gz或者zip文件)
+    - Cobar: coming soon ...
   - 数据准备 
     - 假设本文MySQL所在服务器IP为192.168.0.1，端口为3306，用户名为test，密码为空，我们需要创建schema:dbtest1、dbtest2、dbtest3，table:tb1、tb2，脚本如下:
 
