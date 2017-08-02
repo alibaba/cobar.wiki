@@ -4,7 +4,7 @@
 - [x] Simple CRUD 
 - [ ] DDL
 - [ ] Query plan and optimization
-    - [ ]Push down
+    - [ ] Push down
 - [ ] Distributed paging (Limit m,n)
 - [ ] Distributed functions support  (e.g. MAX / MIN / COUNT / CONCAT ... )
 - [ ] Distributed aggregation support
