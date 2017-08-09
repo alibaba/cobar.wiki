@@ -1,17 +1,21 @@
 # Roadmap
 
 ##### __SQL Layer__  
-- [x] Simple CRUD 
-- [ ] DDL
+- [x] Simple DML/QUERY 
+- [ ] Advanced SQL Parser
+    - DDL/DAL
+    - Homemade Instructions
 - [ ] Query plan and optimization
-    - [ ] Push down
+- [ ] Relational Algebra Executor
 - [ ] Distributed paging (Limit m,n)
 - [ ] Distributed functions support  (e.g. MAX / MIN / COUNT / CONCAT ... )
 - [ ] Distributed aggregation support
-    - [ ] Group by clause
-    - [ ] Order by clause
-    - [ ] Distinct clause
+- [ ] Cost Based Optimizer
+    - [ ] Data Histogram
 - [ ] Distributed Join (LEFT JOIN / RIGHT JOIN / CROSS JOIN)
+    - Nest Loop
+    - Sort Merge
+    - Hash Join
 - [ ] Subquery
 - [ ] Distributed Transactions
 - [ ] Global Index and optimization
