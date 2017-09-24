@@ -23,7 +23,7 @@
 
 ##### __API__  
 - [x] MySQL protocol server
-- [ ] Spark connector
+- [ ] TensorFlow connector
 
 ##### __Admin Tool__  
 - [x] Homemade admin tool(Cobar Manager)
