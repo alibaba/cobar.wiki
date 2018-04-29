@@ -55,9 +55,9 @@ create table tb2(
   - 下载Cobar压缩文件并解压，进入conf目录可以看到schema.xml, rule.xml, server.xml等相关的配置文件
 
 ```
-wget http://code.alibabatech.com/mvn/releases/com/alibaba/cobar/cobar-server/1.2.4/cobar-server-1.2.4.tar.gz 
-tar zxf cobar-server-1.2.4.tar.gz 
-cd cobar-server-1.2.4 #可以看到bin,conf,lib,logs四个目录
+wget https://github.com/alibaba/cobar/releases/download/v1.2.7/cobar-server-1.2.7.tar.gz 
+tar zxf cobar-server-1.2.7.tar.gz
+cd cobar-server-1.2.7 #可以看到bin,conf,lib,logs四个目录
 ```
 
   - schema.xml配置如下(注意:schema.xml包含MySQL的IP、端口、用户名、密码等配置，您需要按照注释 替换为您的MySQL信息。)
